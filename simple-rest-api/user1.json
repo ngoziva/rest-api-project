@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "name": "Femi Ola",
+  "username": "Femi",
+  "email": "oluwafemi@sozenTech.com",
+  "address": {
+    "street": "Pantella Drive",
+    "suite": "Apt. 556",
+    "city": "Calgary",
+    "zipcode": "T3I 3W2"
+  }
+}
+

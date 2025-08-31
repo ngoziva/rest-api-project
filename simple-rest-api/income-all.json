@@ -1,0 +1,7 @@
+[
+  { "userId": 1, "source": "wages", "amount": 1400 },
+  { "userId": 1, "source": "secondary income", "amount": 700 },
+  { "userId": 1, "source": "interest", "amount": 120 },
+  { "userId": 1, "source": "support payment", "amount": 40 },
+  { "userId": 1, "source": "others", "amount": 100 }
+]

@@ -1,0 +1,38 @@
+[
+  { "userId": 1, "category": "Savings", "item": "RRSP", "amount": 1000, "description": "Monthly RRSP contribution" },
+  { "userId": 1, "category": "Savings", "item": "Investment Savings", "amount": 4000, "description": "Investment savings account" },
+  { "userId": 1, "category": "Savings", "item": "Long-term savings", "amount": 5000, "description": "Long-term savings plan" },
+  { "userId": 1, "category": "Savings", "item": "Bonds", "amount": 200, "description": "Bond investments" },
+  { "userId": 1, "category": "Savings", "item": "others", "amount": 500, "description": "Other savings" },
+
+  { "userId": 1, "category": "Payment Obligations", "item": "credit card", "amount": 500, "description": "Credit card payments" },
+  { "userId": 1, "category": "Payment Obligations", "item": "Loan", "amount": 6000, "description": "Loan repayments" },
+  { "userId": 1, "category": "Payment Obligations", "item": "vehicle lease", "amount": 200, "description": "Vehicle lease payments" },
+  { "userId": 1, "category": "Payment Obligations", "item": "Line of credit", "amount": 1000, "description": "Line of credit payments" },
+
+  { "userId": 1, "category": "Insurance", "item": "life insurance", "amount": 400, "description": "Life insurance premium" },
+  { "userId": 1, "category": "Insurance", "item": "health insurance", "amount": 600, "description": "Health insurance premium" },
+  { "userId": 1, "category": "Insurance", "item": "others", "amount": 300, "description": "Other insurance expenses" },
+
+  { "userId": 1, "category": "Housing", "item": "Rent", "amount": 600, "description": "Monthly rent" },
+  { "userId": 1, "category": "Housing", "item": "rent insurance", "amount": 400, "description": "Renters insurance" },
+  { "userId": 1, "category": "Housing", "item": "storage and parking", "amount": 500, "description": "Storage and parking fees" },
+  { "userId": 1, "category": "Housing", "item": "utilities", "amount": 200, "description": "Housing utilities" },
+  { "userId": 1, "category": "Housing", "item": "maintenance", "amount": 100, "description": "Housing maintenance" },
+
+  { "userId": 1, "category": "Utilities", "item": "Phone", "amount": 600, "description": "Phone bill" },
+  { "userId": 1, "category": "Utilities", "item": "Internet", "amount": 300, "description": "Internet bill" },
+  { "userId": 1, "category": "Utilities", "item": "water", "amount": 400, "description": "Water bill" },
+  { "userId": 1, "category": "Utilities", "item": "Heat", "amount": 100, "description": "Heating bill" },
+  { "userId": 1, "category": "Utilities", "item": "Electricity", "amount": 400, "description": "Electricity bill" },
+  { "userId": 1, "category": "Utilities", "item": "Cable", "amount": 200, "description": "Cable TV bill" },
+  { "userId": 1, "category": "Utilities", "item": "others", "amount": 150, "description": "Other utilities" },
+
+  { "userId": 1, "category": "Personal", "item": "transportation", "amount": 50, "description": "Transportation expenses" },
+  { "userId": 1, "category": "Personal", "item": "clothing", "amount": 60, "description": "Clothing expenses" },
+  { "userId": 1, "category": "Personal", "item": "gifts - family", "amount": 40, "description": "Gifts for family" },
+  { "userId": 1, "category": "Personal", "item": "Personal grooming", "amount": 100, "description": "Personal grooming expenses" },
+  { "userId": 1, "category": "Personal", "item": "dining out", "amount": 300, "description": "Dining out expenses" },
+  { "userId": 1, "category": "Personal", "item": "Hobbies", "amount": 200, "description": "Hobbies and leisure" },
+  { "userId": 1, "category": "Personal", "item": "others", "amount": 60, "description": "Other personal expenses" }
+]
